@@ -1,0 +1,35 @@
+{
+  "standard": "Application Branding Standard v1.0, accepted 2026-11-28",
+  "asset_revision": "brand-v1",
+  "approved_image": 45,
+  "assets": {
+    "public/icons/brand-v1/any-192.png": {
+      "master_path": "apps/shoppinglist/pwa/shoppinglist-any-192.png",
+      "sha256": "7a42f42cccd6dd34eae10c61c256e52dadd4a0a21714770aa8560fd90999c768"
+    },
+    "public/icons/brand-v1/any-512.png": {
+      "master_path": "apps/shoppinglist/pwa/shoppinglist-any-512.png",
+      "sha256": "0b461025c5b48720056efdab7e06059cfbded146de8a6c6d3c9c11df82eee656"
+    },
+    "public/icons/brand-v1/maskable-512.png": {
+      "master_path": "apps/shoppinglist/pwa/shoppinglist-maskable-512.png",
+      "sha256": "8f5c8184579162676f97c197e6292f063f8b5644adc8b5aa9ebb65d87fd5bcd9"
+    },
+    "public/icons/brand-v1/apple-touch-180.png": {
+      "master_path": "apps/shoppinglist/apple/shoppinglist-apple-touch-180.png",
+      "sha256": "a55612a7018a4ab59d99afeb5d588d11ccccfbc815af935cf6dce924bd3423b8"
+    },
+    "public/icons/brand-v1/favicon-16.png": {
+      "master_path": "apps/shoppinglist/favicon/favicon-16.png",
+      "sha256": "832ac4e4107c197041a71d1b8ba5e606706d1a1f154909606eb732bf6f5e711b"
+    },
+    "public/icons/brand-v1/favicon-32.png": {
+      "master_path": "apps/shoppinglist/favicon/favicon-32.png",
+      "sha256": "58a5b43dd9dbc9857922316567c0e9f6e8717cede9d95c93b82dc9185bf39a67"
+    },
+    "public/icons/brand-v1/favicon.ico": {
+      "master_path": "apps/shoppinglist/favicon/favicon.ico",
+      "sha256": "91077e17c73524509b9c7530502b9b50b50254d622325e582d46566c2a4c130b"
+    }
+  }
+}
