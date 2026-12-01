@@ -13,3 +13,10 @@ Check build, existing regression suite, desktop/tablet/phone layout, standalone 
 ## Pre-release evidence — 28 November 2026
 
 Production source and existing Vercel domain/branch were reverified before changes. Build passed; 12 existing regression checks passed (sync, revision conflicts, offline journals and recovery). Three additional desktop/tablet/phone branding checks passed: no page overflow, valid manifest, no Chromium installability errors and local storage retained on reload. Small-size and mask previews reviewed. Physical-device installation and existing shortcut icon refresh remain manual checks.
+
+## Production rollout — 30 November 2026
+
+The verified production baseline remained `a5b0c6e70cfecc809105321fa57fa2490791a797`. The exact retained image-45 assets were published through the authorized repository API without changing application source, synchronization, offline journals, recovery behavior or stored shopping data. The existing manifest URL, name, short name, start URL, display mode and colors remain unchanged; only versioned icon references and the separate maskable entry are added. The original icon URLs remain available for rollback compatibility.
+
+Android Chrome may retain a substantially different installed launcher icon because WebAPK treats it as an application-identity change. A fresh installation receives the approved artwork. Before reinstalling ShoppingList, confirm that automatic synchronization reports **Up to date** and that no offline-only or recovery copy is still needed. Do not add a service worker, change manifest identity or clear application storage merely to force an icon refresh.
+
